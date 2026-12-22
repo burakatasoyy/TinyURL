@@ -16,10 +16,13 @@ lint = true
 [default.deploy.parameters]
 capabilities = "CAPABILITY_IAM"
 confirm_changeset = true
-resolve_s3 = true
+resolve_s3 = false
+s3_bucket = "tinyurl-deployment-171160172058-eu-north-1-an"
+role_arn = "arn:aws:iam::171160172058:role/TinyURLCloudFormationExecutionRole"
 
 [default.package.parameters]
-resolve_s3 = true
+resolve_s3 = false
+s3_bucket = "tinyurl-deployment-171160172058-eu-north-1-an"
 
 [default.sync.parameters]
 watch = true
