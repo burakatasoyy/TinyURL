@@ -56,3 +56,8 @@ jobs:
 
       - name: Deploy to AWS
         run: sam deploy --no-confirm-changeset --no-fail-on-empty-changeset
+
+      - name: Run cloud integration tests
+        env:
+          AWS_SAM_STACK_NAME: tinyurl-dev
+        run: python -m pytest tests/integration/ -v
